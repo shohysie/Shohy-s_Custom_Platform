@@ -17,8 +17,8 @@ While not in battle, it becomes inactive, in order to save game resources. "
 @19 = "If the platform is entirely turned off, the carried modules will also be invalid, unless they're persistent or permanent effects."
 
 
-@10000 = "EEex detected. Installing the special module adapted for EEex can enable additional effects such as an extra off-hand attack, but they will not work with Infinity Engine 2.7 and compatibility is not guaranteed.
-Enter 1 to install the special module, or 2 to install normally:"
+@10000 = "EEex detected. Installing the EEex-specific module enables extra effects (e.g. one extra off-hand attack), but compatibility is not guaranteed. 
+Enter 1 for special module, 2 for normal install:"
 @10001 = "Hit"
 @10002 = "Miss"
 @10003 = "Weapon Ineffective."
@@ -27,3 +27,5 @@ Enter 1 to install the special module, or 2 to install normally:"
 @10006 = "Critical Hit"
 @10007 = "Critical Miss"
 @10008 = "Critical Hit Averted"
+@10009 = "EEex detected. Installing the EEex-specific module avoids large-scale script edits, but compatibility is not guaranteed. 
+Enter 1 for special module, 2 for normal install:"

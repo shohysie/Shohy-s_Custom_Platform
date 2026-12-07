@@ -126,6 +126,7 @@ IF
 THEN
 	RESPONSE #100
 		SetGlobal("SY#LVADJUST","LOCALS",1)
+		SetGlobal("SY#HIGHLEVEL","LOCALS",1)
 		ChangeStat(Myself,LEVEL,10,SET)	//LV10
 		Continue()
 END

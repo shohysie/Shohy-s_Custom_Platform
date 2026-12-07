@@ -1,5 +1,5 @@
 ﻿//////////////////////////////////////////////////////////////////////////////
-/////////////Plateforme de réglage personnalisé de Shohy v0.4//////////////
+/////////////Plateforme de réglage personnalisé de Shohy v0.5//////////////
 //////////////////////////////////////////////////////////////////////////////
 
 //////////////Description//////////////
@@ -20,6 +20,9 @@ Modules actuels :
 Désactivation complète de la plateforme : désactive tous les modules, sauf certains effets permanents sur les créatures.
 
 //////////////Historique des versions///////////////
+
+v0.5
+Mieux adapté à EEex, ce qui réduit fortement les modifications de scripts.
 
 v0.4
 Ajout de la version française.

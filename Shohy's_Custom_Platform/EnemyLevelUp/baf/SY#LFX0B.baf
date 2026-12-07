@@ -8,6 +8,7 @@ IF
 	Global("SY#LVFIX","GLOBAL",1)
 THEN
 	RESPONSE #100
+		ReallyForceSpellRES("SY#LFX04",Myself)
 		ReallyForceSpellRES("SY#LFX00",Player1)
 		ReallyForceSpellRES("SY#LFX00",Player2)
 		ReallyForceSpellRES("SY#LFX00",Player3)
